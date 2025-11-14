@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cashiering_Vale_IT13", "Cashiering_Vale_IT13\Cashiering_Vale_IT13.csproj", "{DC62F987-F2DF-4978-8D54-0BC11A6AB98B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DC62F987-F2DF-4978-8D54-0BC11A6AB98B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC62F987-F2DF-4978-8D54-0BC11A6AB98B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC62F987-F2DF-4978-8D54-0BC11A6AB98B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC62F987-F2DF-4978-8D54-0BC11A6AB98B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {139DEF27-4EFE-41B4-8E8F-D4C572F016A6}
+	EndGlobalSection
+EndGlobal
